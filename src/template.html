@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Native plant swaps for Rhode Island · PPLT-AGIKS</title>
+<meta name="description" content="Pair invasive landscape plants in Rhode Island with native plants that do the same job, and find where to buy them locally. A free tool from PPLT-AGIKS, Pocasset Pokanoket Land Trust.">
+<meta name="claude:search" content="An interactive Rhode Island guide that pairs invasive landscape plants with native plants that do the same job. People search or filter invasive trees, shrubs, vines, groundcovers, grasses and pond plants, read why each is a problem and how to spot it, browse native alternatives by sun, soil and coastal conditions, build a shopping list, and find nurseries, plant sales and seed sources on a map. Every plant has a photo, credited to its Wikimedia Commons photographer. Branded PPLT-AGIKS (Pocasset Pokanoket Land Trust) with the AGIKS emblem, ink-green and copper on warm paper; also called an invasive plant alternatives dashboard or a plant-this-not-that guide.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 560'%3E%3Cpath d='M24 30h352L200 280z' fill='%2316283A'/%3E%3Cpath d='M24 530h352L200 280z' fill='%232A5443'/%3E%3C/svg%3E">
+<script>/* Clears the AGIKS Gate service worker left in browsers that opened this site while it needed a login. */
+try{navigator.serviceWorker&&navigator.serviceWorker.getRegistrations().then(rs=>{const old=rs.filter(r=>[r.active,r.waiting,r.installing].some(w=>w&&/agiks-gate-sw\.js$/.test(w.scriptURL)));if(!old.length)return;return Promise.all(old.map(r=>r.unregister())).then(()=>{try{if(navigator.serviceWorker.controller&&!sessionStorage.getItem('ag-retired')){sessionStorage.setItem('ag-retired','1');location.reload()}}catch(e){}})}).catch(()=>{})}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#111915);--ink:light-dark(#17312a,#e8ece6);--body:light-dark(#2c3833,#d3dbd5);--mute:light-dark(#4f5a55,#aab6ae);--line:light-dark(#d9d2c3,#323f38);--green:light-dark(#2a5443,#8cc4a3);--band:light-dark(#17312a,#0d1d16);--tint:light-dark(#f1ece2,#18231e);--copper:light-dark(#a9572a,#e39a5c);--copper-l:#e39a5c;--on-copper:light-dark(#fff,#201a04);--focus:light-dark(#2b6f99,#e39a5c);--red:light-dark(#a3271e,#ff9d93);--redbg:light-dark(#fbedeb,#331a17);--water:light-dark(#d8e7ee,#0d1b22);--land:light-dark(#ebe5d8,#1c2822);--ri:light-dark(#fffdf9,#2a4034);--display:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;--text:Barlow,"Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--text);overflow-x:clip}
+h1,h2,h3,h4,h5{line-height:1.05;margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.005em;color:var(--ink)}
+p{margin:0}a{color:var(--green);text-underline-offset:2px}.sci{font-style:italic}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.nav :focus-visible,.cta :focus-visible,footer :focus-visible{outline-color:var(--copper-l)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}.scroll{overflow-x:auto}.scroll a{flex:none}
+html{scroll-padding-top:72px}code{overflow-wrap:anywhere}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700;background:var(--redbg);color:var(--red)}.pill.n{background:var(--tint);color:var(--green)}
+.btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--green);background:var(--bg);color:var(--green);font-weight:600;font-size:15px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.add{background:var(--green);color:var(--bg)}.btn.add[aria-pressed=true]{background:var(--copper);border-color:var(--copper);color:var(--on-copper)}
+.chip{flex:none;min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-size:15px;font-weight:600}.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--bg);color:var(--body);padding:clamp(18px,3.4vw,30px) 0 clamp(20px,3.2vw,30px);border-bottom:1px solid var(--line)}
+.lockup{display:flex;align-items:center;gap:12px;margin-bottom:clamp(18px,3vw,28px)}
+.lockup .emb{flex:none;width:40px;height:auto;padding:3px;border-radius:8px;background:light-dark(transparent,#f1ece2)}
+.eyebrow{font:600 12.5px/1.2 var(--display);letter-spacing:.24em;text-transform:uppercase;color:var(--copper)}
+.org{display:block;font-weight:600;font-size:15px;line-height:1.3;margin-top:4px;color:var(--ink);text-decoration:none}
+a.org:hover{text-decoration:underline}
+.prog{font-size:13px;line-height:1.35;color:var(--mute)}
+.rule{width:72px;height:4px;background:var(--copper);margin-top:16px}
+.hd{display:grid;gap:14px 40px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hd{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end}}
+.top h1{font-size:clamp(34px,5.8vw,58px);line-height:.98;max-width:24ch;text-wrap:balance}
+.lede{font-size:clamp(16.5px,1.8vw,18.5px);max-width:58ch;margin-top:14px;color:var(--body)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 22px;color:var(--mute);font-size:15px}
+.facts b{color:var(--ink);font:700 clamp(24px,2.8vw,32px)/1 var(--display);margin-right:5px}
+.law{margin-top:14px;background:light-dark(#fbebd6,#2e2013);color:light-dark(#4a2a00,#f3d9bd);border-left:4px solid var(--copper);border-radius:4px 10px 10px 4px;padding:12px 16px;font-size:clamp(15px,1.6vw,16px)}
+.law a{color:inherit;font-weight:700}
+.nav{background:var(--band);z-index:20}
+.nav .wrap{display:flex;gap:2px}
+.nav a{color:#f1ece2;text-decoration:none;padding:12px 14px;min-height:46px;display:flex;align-items:center;font-weight:600;border-bottom:3px solid transparent}
+.nav a:hover{border-color:var(--copper-l)}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;min-height:50px;padding:10px 18px;border-radius:999px;border:0;background:var(--copper);color:var(--on-copper);font-weight:700;box-shadow:0 6px 20px #0005}
+.fab[hidden]{display:none}
+</style>
+<header class="top">
+  <div class="wrap">
+  <div class="lockup">__EMBLEM__<div><div class="eyebrow">PPLT · AGIKS</div><a class="org" href="https://pocassetlandtrust.org" target="_blank" rel="noopener">Pocasset Pokanoket Land Trust</a><div class="prog">Advanced Geospatial Initiative for Kincentric Stewardship</div></div></div>
+  <div class="hd">
+    <div>
+      <h1>Swap invasive plants for Rhode Island natives</h1>
+      <div class="rule"></div>
+      <p class="lede">Spot the invasive plants in your yard, see why they're a problem, choose a native plant that does the same job, and find where to buy it close to home.</p>
+    </div>
+    <div>
+      <p class="facts"><span><b>38</b>invasive plants</span><span><b>58</b>native swaps</span><span><b>14</b>places to buy</span></p>
+      <p class="law"><b>New state law:</b> Rhode Island's Invasive Plant Management Act takes effect January 1, 2027. Sales bans begin once RIDEM adopts its prohibited-plant list. <a href="#law">What it means</a></p>
+    </div>
+  </div>
+  </div>
+</header>
+<nav class="nav" aria-label="Sections">
+  <div class="wrap scroll">
+    <a href="#swap">Swap finder</a><a href="#natives">Native picks</a><a href="#buy">Where to buy</a><a href="#learn">Why it matters</a><a href="#sources">Sources</a>
+  </div>
+</nav>
+<button class="fab" id="mylist" hidden>My list (<span id="lc">0</span>)</button>
+
+<style>
+.sec{padding:clamp(28px,4vw,44px) 0}
+.sec h2{font-size:clamp(28px,3.8vw,40px)}
+.sec h2::after{content:"";display:block;width:56px;height:4px;background:var(--copper);margin-top:10px}
+.sub{color:var(--mute);margin-top:8px;max-width:68ch}
+.fbar{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.fbar input{width:100%;max-width:520px;font-size:16px;padding:12px 14px;min-height:48px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
+.chips{display:flex;gap:8px;padding-bottom:6px}
+@media(min-width:900px){.fbar .chips{flex-wrap:wrap}}
+.finder{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:8px}
+@media(min-width:900px){.finder{grid-template-columns:minmax(270px,340px) minmax(0,1fr)}.pick{position:sticky;top:64px;align-self:start}}
+.pick{display:flex;flex-direction:column;gap:8px}
+.invlist{border:1px solid var(--line);border-radius:12px;max-height:min(62vh,600px);overflow:auto}
+@media(max-width:899px){.invlist{max-height:300px}}
+.grp{position:sticky;top:0;background:var(--tint);font-size:13px;font-weight:700;padding:6px 14px;color:var(--mute);z-index:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;padding:9px 14px;min-height:52px;border:0;border-top:1px solid var(--line);background:none}
+.row[aria-current=true]{background:var(--redbg)}
+.row b{display:block;font-weight:600}
+.row small{display:block;color:var(--mute);font-style:italic;font-size:13px}
+.row em{display:block;font-style:normal;font-size:13px;color:var(--green)}
+.row .st{flex:none;font-size:13px;font-weight:700;color:var(--red)}
+.row .rt{flex:1}
+.th{flex:none;width:44px;height:44px;border-radius:8px;object-fit:cover;background:var(--tint)}
+.dh{display:grid;gap:14px 24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:620px){.dh{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.ph{margin:0}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;background:var(--tint)}
+.ph figcaption{font-size:12px;line-height:1.4;color:var(--mute);margin-top:6px}
+.ph figcaption a{color:inherit}
+.cimg{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:3/2;object-fit:cover;margin:-16px -16px 4px;border-radius:12px 12px 0 0;background:var(--line)}
+.cnt{font-size:13px;color:var(--mute)}
+.none{padding:16px;color:var(--mute)}
+.detail{border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.detail h3{font-size:clamp(30px,4vw,42px);margin-top:12px}
+.detail .sci.big{font-size:18px;margin-top:4px;color:var(--mute)}
+.aka{color:var(--mute);margin-top:8px}
+.two{display:grid;gap:20px;margin-top:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.two{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.detail h4{font-size:18px;margin-bottom:8px}
+.detail ul{margin:0;padding-left:20px}.detail li+li{margin-top:6px}
+.go{margin-top:10px;font-weight:600}
+.pi{margin-top:26px}
+.swaps{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.sw{background:var(--tint);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.sw h5{font-size:20px;margin-top:4px}
+.av{font-size:13px;font-weight:600;color:var(--mute)}
+.cond{font-size:14px;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.wtb{margin-top:18px;font-weight:600}
+</style>
+<section id="swap" class="sec">
+  <div class="wrap">
+    <h2>Swap finder</h2>
+    <p class="sub">Pick an invasive plant, or search for one you have, to see why it's a problem and which Rhode Island natives can take its place.</p>
+    <div class="fbar">
+      <label for="q" class="vh">Search plants</label>
+      <input id="q" type="search" placeholder="Search, e.g. burning bush or vinca" autocomplete="off">
+      <div id="needs" class="chips scroll" role="group" aria-label="Filter by what the plant is used for"></div>
+    </div>
+    <div class="finder">
+      <div class="pick">
+        <p class="cnt" id="icnt" aria-live="polite"></p>
+        <div id="inv" class="invlist"></div>
+      </div>
+      <article id="detail" class="detail" aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--tint)}
+.nf{display:flex;flex-direction:column;gap:8px;margin-top:20px}
+.nf .chips{align-items:center}
+.nf .lab{flex:none;width:58px;font-size:14px;font-weight:700;color:var(--mute)}
+.ngrid{display:grid;gap:14px;margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,272px),1fr))}
+.nt{background:var(--bg);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.nt h3{font-size:20px;margin-top:4px}
+.rep{font-size:14px}
+.more{margin-top:16px}.more[hidden]{display:none}
+</style>
+<section id="natives" class="sec alt">
+  <div class="wrap">
+    <h2>Native picks</h2>
+    <p class="sub">Every native plant in this guide. Filter by your site's light, soil and setting; within a row, any choice counts.</p>
+    <div class="nf" id="nf"></div>
+    <p class="cnt" id="ncnt" aria-live="polite"></p>
+    <div id="ngrid" class="ngrid"></div>
+    <button class="btn more" id="nmore" hidden>Show all 58 native plants</button>
+  </div>
+</section>
+
+<style>
+.buy{display:grid;gap:24px;margin-top:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.buy{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.map{position:sticky;top:64px;align-self:start}}
+.map{margin:0}
+.map svg{width:100%;height:auto;display:block;border-radius:14px;background:var(--water);max-height:78vh}
+.map figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.ctx{fill:var(--land)}
+.co{fill:var(--ri);stroke:var(--line);stroke-width:1.5;stroke-linejoin:round}
+.ml{font:italic 500 25px Barlow,"Helvetica Neue",Arial,sans-serif;fill:var(--mute)}
+.pin{cursor:pointer}
+.pin .hit{fill:transparent}
+.pin .dot{fill:var(--green);stroke:var(--ri);stroke-width:4}
+.pin.on .dot{fill:var(--copper-l);stroke:var(--ink)}
+.pin text{font:600 26px "Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--ri);stroke-width:7px;stroke-linejoin:round}
+.pin:focus{outline:none}.pin:focus-visible .dot{stroke:var(--focus);stroke-width:8}
+.bf{display:flex;flex-direction:column;gap:8px}
+.bf label{font-weight:700;font-size:14px}
+.bf select{min-height:46px;font-size:16px;border:2px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);max-width:340px}
+.srcs{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.src{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.src.hi{border-color:var(--green);box-shadow:inset 0 0 0 2px var(--green)}
+.src h3{font-size:20px}
+.where{font-weight:600}
+.contact{font-size:15px;color:var(--mute)}
+.reset{border:0;background:none;color:var(--green);font-weight:700;text-decoration:underline;padding:10px 0;min-height:44px}
+.tipsgrid{display:grid;gap:24px;margin-top:32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.tipsgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.tipsgrid h3{font-size:22px;margin-bottom:8px}
+.tipsgrid ul{margin:0;padding-left:20px}.tipsgrid li+li{margin-top:6px}
+</style>
+<section id="buy" class="sec">
+  <div class="wrap">
+    <h2>Where to buy native plants</h2>
+    <p class="sub">Nurseries, plant sales and seed sources in and near Rhode Island. Stock changes by season, so call or check online before you go. East Bay and Aquidneck gardeners: the closest listed sources are just over the line in Swansea, Westport, Dartmouth and Rehoboth, Mass.</p>
+    <div class="buy">
+      <figure class="map">
+        <svg id="map" viewBox="0 0 __W__ __H__" role="group" aria-label="Map of Rhode Island and nearby Massachusetts showing where native plant sources are">
+__MAPSVG__
+          <g id="pins"></g>
+        </svg>
+        <figcaption>Pins are approximate (town level). Select one to show its sources. Not shown: Native Plant Trust in Framingham, Mass., and online seed.</figcaption>
+      </figure>
+      <div>
+        <div class="bf">
+          <label for="town">Sort by distance from your town</label>
+          <select id="town"><option value="">Choose a Rhode Island town</option></select>
+          <div id="kinds" class="chips scroll" role="group" aria-label="Type of source"></div>
+          <div id="areas" class="chips scroll" role="group" aria-label="Area"></div>
+        </div>
+        <p class="cnt" id="scnt" aria-live="polite"></p>
+        <ol id="srcs" class="srcs"></ol>
+      </div>
+    </div>
+    <div class="tipsgrid">
+      <div>
+        <h3>Shopping tips</h3>
+        <ul>
+          <li><b>Shop by scientific name.</b> Common names get shared: "bush honeysuckle" and "bittersweet" each cover a native and an invasive.</li>
+          <li><b>Ask for straight species or local ecotypes</b> (ecoregion 59 covers Rhode Island). Plants grown from local seed are best adapted here.</li>
+          <li><b>Go easy on cultivars that change leaf color.</b> Purple or gold leaves may feed fewer insects than the green wild form.</li>
+          <li><b>Ask whether plants were treated with systemic insecticides</b> such as neonicotinoids, which can harm the pollinators you're planting for.</li>
+          <li><b>Check pots before planting</b> for jumping worms and weed seedlings riding along.</li>
+          <li><b>Plant in fall or spring.</b> Natives sold as plugs are cheap and catch up fast.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Find more plants and sellers</h3>
+        <ul>
+          <li><a href="https://web.uri.edu/rinativeplants/" target="_blank" rel="noopener">RI Native Plant Guide</a> (URI Cooperative Extension and RI Natural History Survey): search Rhode Island natives by sun, shade, drought and coastal zone.</li>
+          <li><a href="https://gobotany.nativeplanttrust.org/" target="_blank" rel="noopener">Go Botany</a> (Native Plant Trust): photos and identification for New England plants, native and invasive.</li>
+          <li><a href="https://riwps.org/native-plant-sales/" target="_blank" rel="noopener">RI Wild Plant Society</a>: sale dates and plant lists, posted before each sale.</li>
+          <li><a href="https://www.mass.gov/service-details/garden-centers-and-nurseries-that-sell-native-plants" target="_blank" rel="noopener">Massachusetts native plant seller list</a>: more nurseries just over the border.</li>
+          <li><a href="https://www.nativeplanttrust.org/for-your-garden/buy-native-plants/" target="_blank" rel="noopener">Native Plant Trust plant list</a>: what's available and when, with pre-orders.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lg{display:grid;gap:18px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.lg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lg .wide{grid-column:1/-1}}
+.lb{background:var(--bg);border-radius:14px;padding:clamp(18px,3vw,26px);display:flex;flex-direction:column;gap:10px}
+.lb h3{font-size:clamp(22px,2.6vw,28px)}
+.lb ul{margin:0;padding-left:20px}.lb li+li{margin-top:6px}
+.defs{font-size:15px;color:var(--mute)}
+.big2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.big2 p{font-size:17px}
+.big2 b{display:block;font-size:clamp(38px,5vw,52px);line-height:1;color:var(--green)}
+.cta{background:var(--band);color:#e9e4d8;border-radius:14px;padding:clamp(18px,3vw,28px);display:flex;flex-direction:column;gap:12px}
+.cta h3{color:#fbf8f2;font-size:clamp(24px,3vw,32px)}
+.cta .tl{font-size:19px;color:#fbf8f2;font-weight:600}
+.cta a{color:#fbf8f2}
+.cta .btn{background:var(--copper-l);border-color:var(--copper-l);color:#201a04;align-self:flex-start}
+</style>
+<section id="learn" class="sec alt">
+  <div class="wrap">
+    <h2>Why it matters</h2>
+    <div class="lg">
+      <div class="lb">
+        <h3>Invasive means it escapes and does harm</h3>
+        <p>Most non-native garden plants stay where you put them. Invasive ones spread on their own into woods, fields and wetlands and crowd out the native plants that wildlife depends on. Native to North America isn't the same as native to Rhode Island: trumpet creeper and Hercules' club grow wild farther south but are invasive here.</p>
+        <p class="defs"><b>Widespread:</b> known from many places in Rhode Island. <b>Localized:</b> known from only a few sites, so stopping it now matters most. Both come from the Rhode Island Invasive Species Council's 2020 list.</p>
+      </div>
+      <div class="lb">
+        <h3>Yard plants escape on wings, wind and water</h3>
+        <ul>
+          <li><b>Birds</b> eat berries from barberry, burning bush, honeysuckle and bittersweet and drop the seeds in the woods.</li>
+          <li><b>Wind</b> carries the winged or fluffy seeds of Norway maple, princess tree and sweet autumn clematis.</li>
+          <li><b>Soil and yard waste</b> move runners and root bits of knotweed, goutweed, bamboo and vinca.</li>
+          <li><b>Water</b> carries yellow iris seeds, celandine bulblets and parrot feather fragments downstream.</li>
+        </ul>
+      </div>
+      <div class="lb wide">
+        <h3>Native plants feed the birds you see</h3>
+        <div class="big2">
+          <p><b>96%</b>of land birds raise their young on insects, mostly caterpillars.</p>
+          <p><b>6,000–9,000</b>caterpillars to raise one brood of chickadees.</p>
+        </div>
+        <p>Most of those caterpillars can eat only the native plants they evolved with: monarchs need milkweed, and spicebush swallowtails need spicebush or sassafras. In a study of suburban yards, chickadees were less likely to breed where non-native plants dominated. Native fruits like arrowwood, dogwood and spicebush berries are rich in fat, too, which is fuel for fall migration.</p>
+      </div>
+      <div class="lb" id="law">
+        <h3>Rhode Island's new invasive plant law</h3>
+        <p>The <a href="https://webserver.rilegislature.gov/PublicLaws/law26/law26208.htm" target="_blank" rel="noopener">Rhode Island Invasive Plant Management Act</a> (2026-H 7071 Sub A), enacted June 19, 2026, takes effect January 1, 2027. It bars importing, distributing or selling non-native invasive plants as defined by RIDEM, with fines of up to $500. The ban applies once RIDEM's rules and prohibited-plant list take effect, and RIDEM will keep one combined list with the state's prohibited aquatic plants.</p>
+        <p>Until then, no land plant is banned from sale here; Rhode Island was the only New England state without such a list. The plants in this guide come from the Invasive Species Council's non-regulatory list, not from RIDEM's future one.</p>
+      </div>
+      <div class="lb">
+        <h3>Already have invasives? Start with the seeds</h3>
+        <ul>
+          <li><b>Stop the seed.</b> Cut off berries and seed heads before they ripen.</li>
+          <li><b>Pull young plants</b> when the soil is moist, roots and all.</li>
+          <li><b>Bag it.</b> Don't compost berries, seeds, roots or runners, and never dump yard waste in the woods.</li>
+          <li><b>Fill the gap</b> with natives right away so invasives don't move back in.</li>
+          <li><b>Get help with big jobs.</b> Large woody infestations and any herbicide work are best left to a licensed professional.</li>
+        </ul>
+      </div>
+      <aside class="cta wide">
+        <h3>Invasives in your woods?</h3>
+        <p class="tl">RI Forestry Support Program: Free workshops, planning support, and on-the-ground assistance for Rhode Island landowners.</p>
+        <p>A Pocasset Pokanoket Land Trust program in partnership with RIDEM's Division of Forest Environment, protecting the forest plants that give us food, medicine and materials. It starts with a workshop; sign up to hear about upcoming dates.</p>
+        <a class="btn" href="https://form.jotform.com/PPLT/registerInvasivesWorkshop" target="_blank" rel="noopener">Register for a workshop</a>
+        <p>Questions: info@pocassetlandtrust.org</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.srcl{margin:16px 0 0;padding-left:20px;max-width:900px}.srcl li+li{margin-top:8px}
+.note{margin-top:18px;color:var(--mute);font-size:15px;max-width:900px}
+.cred{margin-top:22px;border-top:1px solid var(--line);padding-top:6px}
+.cred summary{cursor:pointer;font-weight:700;font-size:18px;min-height:44px;display:flex;align-items:center}
+.cred summary::before{content:"";width:0;height:0;border:6px solid transparent;border-left:8px solid var(--copper);margin:0 8px 0 2px;transition:transform .15s}
+.cred[open] summary::before{transform:rotate(90deg) translateX(3px)}
+.cred summary::-webkit-details-marker{display:none}
+.cred p{color:var(--mute);font-size:15px;max-width:900px;margin:6px 0 12px}
+.credl{margin:0;padding-left:22px;columns:2 340px;column-gap:36px;font-size:14px}
+.credl li{break-inside:avoid;margin-bottom:6px}
+footer{background:var(--band);color:#d9d2c3;padding:28px 0;font-size:15px}
+footer .fl{display:flex;gap:14px;align-items:flex-start}
+footer .emb{flex:none;width:30px;height:auto;padding:3px;border-radius:6px;background:#f1ece2}
+footer .eyebrow{color:var(--copper-l);margin-bottom:6px}
+footer p+p{margin-top:6px}
+footer a{color:#f1ece2}
+footer p+p{margin-top:6px}
+</style>
+<section id="sources" class="sec">
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ol class="srcl">
+      <li>Rhode Island Invasive Species Council, <a href="https://www.crmc.ri.gov/invasives/RINHS_Invasives_2020.pdf" target="_blank" rel="noopener">Invasive Plants in Rhode Island, 2020</a> (species list and Widespread/Localized status; non-regulatory). Where its two tables disagree for autumn and Russian olive, we used Widespread.</li>
+      <li>RI General Assembly, <a href="https://webserver.rilegislature.gov/PublicLaws/law26/law26208.htm" target="_blank" rel="noopener">2026-H 7071 Sub A, Rhode Island Invasive Plant Management Act</a>; <a href="https://ecori.org/house-considers-hit-list-for-invasive-plants/" target="_blank" rel="noopener">ecoRI News</a> on the bill's hearing.</li>
+      <li>RIDEM, <a href="https://dem.ri.gov/programs/water/quality/surface-water/aisplant.php" target="_blank" rel="noopener">Aquatic invasive plants in Rhode Island</a> (parrot feather, water hyacinth, yellow floating heart).</li>
+      <li>Williams et al., 2017, <a href="https://academic.oup.com/ee/article/46/6/1329/4159248" target="_blank" rel="noopener">long-term effects of Japanese barberry management on blacklegged ticks</a>, Environmental Entomology.</li>
+      <li>Narango, Tallamy and Marra, 2018, <a href="https://repository.si.edu/items/30cbe9eb-421c-44a7-b570-0fa0276484ca" target="_blank" rel="noopener">Native plants improve breeding and foraging habitat for an insectivorous bird</a>; <a href="https://www.audubon.org/magazine/new-research-further-proves-native-plants-offer-more-bugs-birds" target="_blank" rel="noopener">Audubon</a> and <a href="https://nwf.org/Magazines/National-Wildlife/2015/FebMarch/Animals/Chickadees-And-Native-Trees" target="_blank" rel="noopener">National Wildlife Federation</a> summaries (caterpillar counts, birds that feed insects to their young).</li>
+      <li>Native Plant Trust, <a href="https://gobotany.nativeplanttrust.org/" target="_blank" rel="noopener">Go Botany</a> (identification and New England distribution) and its <a href="https://www.nativeplanttrust.org/support/more-for-members/" target="_blank" rel="noopener">list of member-discount nurseries</a>.</li>
+      <li>URI Cooperative Extension and RI Natural History Survey, <a href="https://web.uri.edu/rinativeplants/" target="_blank" rel="noopener">RI Native Plant Guide</a>.</li>
+      <li>RI Wild Plant Society, <a href="https://riwps.org/native-plant-sales/" target="_blank" rel="noopener">native plant sales</a> and <a href="https://riwps.org/reseeding-ri/" target="_blank" rel="noopener">ReSeeding Rhode Island</a>.</li>
+      <li>ecoRI News, Oct. 29, 2025: <a href="https://ecori.org/wild-idea-collect-and-grow-native-seeds/" target="_blank" rel="noopener">Plant Community RI</a> and <a href="https://ecori.org/?p=89563" target="_blank" rel="noopener">Dragonfly Nurseries and Butterfly Effect Farm</a>.</li>
+      <li>Commonwealth of Massachusetts, <a href="https://www.mass.gov/service-details/garden-centers-and-nurseries-that-sell-native-plants" target="_blank" rel="noopener">nurseries and garden centers that sell native plants</a>; <a href="https://www.southsideclt.org" target="_blank" rel="noopener">Southside Community Land Trust</a>; each seller's own website.</li>
+      <li>Plant photos: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> contributors. See the <a href="#credits">photo credits</a> for each photographer and license.</li>
+    </ol>
+    <p class="note">"Easy to find" is a general guide to what garden centers tend to stock, not a live inventory. Seller listings are not endorsements. Distances are straight-line estimates from town centers.</p>
+    <details class="cred" id="credits">
+      <summary>Photo credits</summary>
+      <p>Plant photos are from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>, used under the licenses listed. We cropped and resized them; photos under a ShareAlike (BY-SA) license are shared here under that same license. Select a photographer's name to see the original file.</p>
+      <ol id="phcred" class="credl"></ol>
+    </details>
+  </div>
+</section>
+<footer>
+  <div class="wrap fl">
+    __MARK__
+    <div>
+      <p class="eyebrow">PPLT · AGIKS</p>
+      <p>Produced by PPLT-AGIKS, <a href="https://pocassetlandtrust.org" target="_blank" rel="noopener">Pocasset Pokanoket Land Trust</a>. Plant lists, laws and sellers checked December 2026.</p>
+      <p>© 2026 Pocasset Pokanoket Land Trust. All rights reserved. Plant photos keep their own licenses; see the <a href="#credits">photo credits</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+dialog{border:0;border-radius:16px;padding:0;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 32px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0a140ecc}
+.dlgin{padding:clamp(18px,4vw,28px);display:flex;flex-direction:column;gap:10px}
+.x{align-self:flex-end;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px;padding:8px 14px;font-weight:600}
+#dlgc h3{font-size:clamp(28px,4vw,36px)}
+#dlgc h4{font-size:18px;margin-top:10px}
+#dlgc ul{margin:0;padding-left:20px}#dlgc li+li{margin-top:6px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px 18px;margin:6px 0 0}
+.dl div{border-top:1px solid var(--line);padding-top:6px}
+.dl dt{font-size:13px;font-weight:700;color:var(--mute)}.dl dd{margin:0}
+.ml2{list-style:none;padding:0!important}
+.ml2 li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:8px}
+.ml2 .li2{display:flex;align-items:center;gap:10px}
+.dph img{aspect-ratio:16/9}
+#ltxt{width:100%;font-size:15px;border:1.5px solid var(--line);border-radius:10px;padding:10px;background:var(--tint)}
+</style>
+<dialog id="dlg" aria-labelledby="dlgt">
+  <div class="dlgin">
+    <button class="x" data-close>Close</button>
+    <div id="dlgc"></div>
+  </div>
+</dialog>
+
+<script>
+{
+const D=__DATA__;
+const M=__MAP__;
+const INV=D.inv,NAT=D.nat,SRC=D.src,PL=D.places,TOWNS=D.towns;
+const N={},I={},P={};
+NAT.forEach(n=>N[n.id]=n);INV.forEach(v=>I[v.id]=v);PL.forEach(p=>P[p.id]=p);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const TYPES={tree:'Trees',shrub:'Shrubs',vine:'Vines',ground:'Groundcovers & flowers',grass:'Grasses',water:'Water gardens'};
+const TYPE1={tree:'Tree',shrub:'Shrub',vine:'Vine',ground:'Groundcover or perennial',grass:'Grass',water:'Water plant'};
+const NEEDS=[['shade','Shade trees'],['flowers','Flowers'],['fall','Fall color'],['hedge','Hedges & screens'],['berries','Berries'],['ground','Groundcovers'],['vine','Vines'],['grass','Grasses'],['wet','Wet spots & ponds'],['coast','Coastal']];
+const STAT={W:'Widespread in RI',L:'Localized in RI'};
+const NF=[['Light',[['l:S','Sun'],['l:P','Part shade'],['l:H','Shade']]],['Soil',[['w:D','Dry'],['w:M','Average'],['w:W','Wet']]],['Type',[['t:tree','Trees'],['t:shrub','Shrubs'],['t:vine','Vines'],['t:ground','Groundcovers & flowers'],['t:grass','Grasses'],['t:water','Water']]],['Also',[['x:salt','Salt-tolerant'],['x:easy','Easy to find']]]];
+const KINDS={nursery:'Native nursery',garden:'Garden center',sale:'Plant sale',seed:'Seeds',wholesale:'Wholesale'};
+const AREAS=[['south','South County'],['kent','East Greenwich & Kent'],['prov','Providence & north'],['ma','Nearby Massachusetts'],['online','Online & regional']];
+const gb=q=>'https://gobotany.nativeplanttrust.org/search/?q='+encodeURIComponent(q);
+const PH=D.ph;
+const fileUrl=f=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(f);
+const licTxt=p=>p[3]?`<a href="${p[3]}" target="_blank" rel="noopener">${esc(p[2])}</a>`:esc(p[2].toLowerCase());
+const credit=id=>{const p=PH[id];return p?`Photo: <a href="${fileUrl(p[0])}" target="_blank" rel="noopener">${esc(p[1])}</a>, ${licTxt(p)}, via Wikimedia Commons`:''};
+const creditTxt=id=>{const p=PH[id];return p?`${p[1]}, ${p[2]}, Wikimedia Commons`:''};
+const pic=(id,alt,cls,lazy)=>`<img${cls?` class="${cls}"`:''} src="img/${id}.jpg" width="800" height="533" alt="${esc(alt)}"${lazy?' loading="lazy"':''} decoding="async">`;
+const thumb=id=>`<img class="th" src="img/t/${id}.jpg" width="160" height="160" alt="" loading="lazy" decoding="async">`;
+const host=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ');
+const span=(a,w)=>{const x=[...a].map(c=>w[c]);return x.length>1?x[0]+' to '+x[x.length-1]:x[0]};
+const light=l=>l==='S'?'Full sun':(s=>s[0].toUpperCase()+s.slice(1))(span(l,{S:'sun',P:'part shade',H:'shade'}));
+const soil=w=>(s=>s[0].toUpperCase()+s.slice(1))(span(w,{D:'dry',M:'average',W:'wet'}))+' soil';
+const avail=n=>n.a?'Easy to find':'Native nurseries & sales';
+const REP={};INV.forEach(v=>v.sw.forEach(([id])=>(REP[id]=REP[id]||[]).push(v.id)));
+const HAY={};INV.forEach(v=>HAY[v.id]=norm([v.n,v.s,v.aka].join(' ')));
+const NHAY={};NAT.forEach(n=>NHAY[n.id]=norm(n.n+' '+n.s));
+
+let S={q:'',need:'',sel:'barberry',nf:[],nall:false,area:'',kind:'',place:'',town:'',list:[]};
+const KEY='ri-native-swap-list';
+const loadList=()=>{try{const a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a.filter(id=>N[id]):[]}catch(e){return[]}};
+const saveList=()=>{try{localStorage.setItem(KEY,JSON.stringify(S.list))}catch(e){}};
+
+/* ---------- swap finder ---------- */
+const renderNeeds=()=>{$('#needs').innerHTML=`<button class="chip" data-need="" aria-pressed="${!S.need}">All</button>`+NEEDS.map(([k,l])=>`<button class="chip" data-need="${k}" aria-pressed="${S.need===k}">${l}</button>`).join('')};
+const matchNat=(v,q)=>q&&!HAY[v.id].includes(q)?v.sw.map(([id])=>N[id]).find(n=>NHAY[n.id].includes(q)):null;
+const visible=()=>{const q=norm(S.q).trim();return INV.filter(v=>(!S.need||v.need.includes(S.need))&&(!q||HAY[v.id].includes(q)||matchNat(v,q)))};
+const renderList=()=>{
+  const q=norm(S.q).trim(),rows=visible();let h='';
+  for(const t in TYPES){const g=rows.filter(v=>v.t===t);if(!g.length)continue;
+    h+=`<div class="grp">${TYPES[t]}</div>`+g.map(v=>{const m=matchNat(v,q);return `<button class="row" data-id="${v.id}" aria-current="${v.id===S.sel}">${thumb(v.id)}<span class="rt"><b>${esc(v.n)}</b><small>${esc(v.s)}</small>${m?`<em>Swap: ${esc(m.n)}</em>`:''}</span><span class="st">${v.st==='W'?'Widespread':'Localized'}</span></button>`}).join('')}
+  $('#inv').innerHTML=h||`<p class="none">Nothing on this list matches. The plant may not be invasive in Rhode Island; check the <a href="https://www.crmc.ri.gov/invasives/RINHS_Invasives_2020.pdf" target="_blank" rel="noopener">Invasive Species Council list</a> or clear the filters.</p>`;
+  $('#icnt').textContent=rows.length===INV.length?`${INV.length} invasive plants`:`Showing ${rows.length} of ${INV.length} invasive plants`;
+};
+const swapCard=(n,why)=>{const on=S.list.includes(n.id);return `<div class="sw">${pic(n.id,'','cimg',true)}<p class="tags"><span class="pill n">${n.st?'Regional native':'RI native'}</span><span class="av">${avail(n)}</span></p><h5>${esc(n.n)}</h5><p class="sci">${esc(n.s)}</p><p><b>Why it works:</b> ${esc(why)}</p><p class="cond">${esc(TYPE1[n.t])} · ${esc(n.h)} · ${esc(light(n.l))} · ${esc(soil(n.w))}${n.salt?' · Salt-tolerant':''}</p><div class="btns"><button class="btn" data-prof="${n.id}">About this plant</button><button class="btn add" data-add="${n.id}" aria-pressed="${on}">${on?'On my list':'Add to my list'}</button></div></div>`};
+const renderDetail=()=>{
+  const v=I[S.sel]||INV[0];
+  $('#detail').innerHTML=`<div class="dh"><figure class="ph">${pic(v.id,'Photo of '+v.n,'',false)}<figcaption>${credit(v.id)}</figcaption></figure>
+  <div><p class="tags"><span class="pill">Invasive</span><span class="pill">${STAT[v.st]}</span><span class="av">${esc(TYPE1[v.t])}</span></p>
+  <h3>${esc(v.n)}</h3><p class="sci big">${esc(v.s)}</p><p class="aka"><b>Also sold or known as:</b> ${esc(v.aka)}</p></div></div>
+  <div class="two"><div><h4>Why it's a problem</h4><ul>${v.why.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div><h4>How to spot it</h4><p>${esc(v.spot)}</p><p class="go"><a href="${gb(v.gb||v.s)}" target="_blank" rel="noopener">More photos on Go Botany</a></p></div></div>
+  <h4 class="pi">Plant these instead</h4><div class="swaps">${v.sw.map(([id,w])=>swapCard(N[id],w)).join('')}</div>
+  <p class="wtb"><a href="#buy">Where to buy these natives</a></p>`;
+};
+
+/* ---------- native picks ---------- */
+const renderNF=()=>{$('#nf').innerHTML=NF.map(([g,opts])=>`<div class="chips scroll" role="group" aria-label="${g}"><span class="lab">${g}</span>${opts.map(([k,l])=>`<button class="chip" data-nf="${k}" aria-pressed="${S.nf.includes(k)}">${l}</button>`).join('')}</div>`).join('')};
+const natOk=n=>{const by={};S.nf.forEach(f=>{const[g,v]=f.split(':');(by[g]=by[g]||[]).push(v)});
+  return Object.entries(by).every(([g,vals])=>g==='x'?vals.every(v=>v==='salt'?n.salt:n.a):vals.some(v=>g==='l'?n.l.includes(v):g==='w'?n.w.includes(v):n.t===v))};
+const renderNat=()=>{
+  const rows=NAT.filter(natOk),cut=!S.nf.length&&!S.nall&&rows.length>12,shown=cut?rows.slice(0,12):rows;
+  $('#nmore').hidden=!cut;
+  $('#ngrid').innerHTML=shown.map(n=>{const on=S.list.includes(n.id);return `<article class="nt">${pic(n.id,'','cimg',true)}<p class="tags">${n.salt?'<span class="pill n">Salt-tolerant</span>':''}<span class="av">${avail(n)}</span></p><h3>${esc(n.n)}</h3><p class="sci">${esc(n.s)}</p><p class="cond">${esc(TYPE1[n.t])} · ${esc(n.h)} · ${esc(light(n.l))} · ${esc(soil(n.w))}<br>Blooms: ${esc(n.bl)}</p><p>${esc(n.g[0])}</p><p class="rep"><b>Replaces:</b> ${(REP[n.id]||[]).map(id=>`<a href="#${id}">${esc(I[id].n)}</a>`).join(', ')}</p><div class="btns"><button class="btn" data-prof="${n.id}">About this plant</button><button class="btn add" data-add="${n.id}" aria-pressed="${on}">${on?'On my list':'Add to my list'}</button></div></article>`}).join('')||'<p class="none">No native plants match all of those. Try fewer filters.</p>';
+  $('#ncnt').textContent=shown.length===NAT.length?`${NAT.length} native plants`:`Showing ${shown.length} of ${NAT.length} native plants`;
+};
+
+/* ---------- where to buy ---------- */
+const xy=(lat,lon)=>[(lon-M.lonMin)*M.cos0*M.k,(M.latMax-lat)*M.k];
+const miles=(a,b)=>{const r=Math.PI/180,dLa=(b[0]-a[0])*r,dLo=(b[1]-a[1])*r,h=Math.sin(dLa/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dLo/2)**2;return 3958.8*2*Math.asin(Math.sqrt(h))};
+const pts=s=>s.pts||s.pl.map(id=>[P[id].lat,P[id].lon]);
+const dist=s=>{const t=TOWNS.find(t=>t[0]===S.town);if(!t)return null;const p=pts(s);return p.length?Math.min(...p.map(q=>miles([t[1],t[2]],q))):null};
+const renderPins=()=>{$('#pins').innerHTML=PL.map(p=>{const[x,y]=xy(p.lat,p.lon),n=SRC.filter(s=>s.pl.includes(p.id)).length,lab=esc(p.label)+(n>1?` (${n})`:'');
+  const tx=p.side==='l'?`x="-20" y="9" text-anchor="end"`:p.side==='t'?`x="0" y="-24" text-anchor="middle"`:`x="20" y="9"`;
+  return `<g class="pin${S.place===p.id?' on':''}" data-pl="${p.id}" tabindex="0" role="button" aria-pressed="${S.place===p.id}" aria-label="${esc(p.label)}: ${n} source${n>1?'s':''}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle class="hit" r="32"/><circle class="dot" r="12"/><text ${tx}>${lab}</text></g>`}).join('')};
+const renderBuyF=()=>{
+  $('#kinds').innerHTML=`<button class="chip" data-kind="" aria-pressed="${!S.kind}">All types</button>`+Object.entries(KINDS).map(([k,l])=>`<button class="chip" data-kind="${k}" aria-pressed="${S.kind===k}">${l}</button>`).join('');
+  $('#areas').innerHTML=`<button class="chip" data-area="" aria-pressed="${!S.area}">All areas</button>`+AREAS.map(([k,l])=>`<button class="chip" data-area="${k}" aria-pressed="${S.area===k}">${l}</button>`).join('');
+};
+const renderSrc=()=>{
+  let rows=SRC.filter(s=>(!S.kind||s.kind===S.kind)&&(!S.area||s.area===S.area)&&(!S.place||s.pl.includes(S.place))).map(s=>({s,d:dist(s)}));
+  if(S.town)rows.sort((a,b)=>(a.d??1e9)-(b.d??1e9));
+  $('#srcs').innerHTML=rows.map(({s,d})=>`<li class="src${S.place&&s.pl.includes(S.place)?' hi':''}" id="s-${s.id}"><p class="tags"><span class="pill n">${KINDS[s.kind]}</span>${d!=null?`<span class="av">About ${Math.max(1,Math.round(d))} mi from ${esc(S.town)}</span>`:''}</p><h3>${esc(s.n)}</h3><p class="where">${esc(s.town)}</p><p>${esc(s.what)}</p>${s.when?`<p><b>When:</b> ${esc(s.when)}</p>`:''}<p class="contact">${[s.addr,s.phone].filter(Boolean).map(esc).join(' · ')}${s.addr||s.phone?' · ':''}<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host(s.url))}</a></p></li>`).join('')||'<li class="none">No sources match. Try another type or area.</li>';
+  const pl=S.place?`<button class="reset" data-pl="">Showing ${esc(P[S.place].label)} only. Show all</button>`:'';
+  $('#scnt').innerHTML=(rows.length===SRC.length?`${SRC.length} sources`:`${rows.length} of ${SRC.length} sources`)+(pl?' · ':'')+pl;
+};
+
+/* ---------- my list + dialog ---------- */
+const dlg=$('#dlg');
+const openD=()=>{if(dlg.open)return;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')};
+const closeD=()=>{if(dlg.close)dlg.close();else dlg.removeAttribute('open')};
+const listText=()=>S.list.map(id=>{const n=N[id],r=(REP[id]||[]).map(i=>I[i].n).join(', ');return `${n.n} (${n.s})${r?' - instead of '+r:''}`}).join('\n');
+const prof=id=>{const n=N[id];if(!n)return;const on=S.list.includes(id);
+  $('#dlgc').innerHTML=`<figure class="ph dph">${pic(id,'Photo of '+n.n,'',false)}<figcaption>${credit(id)}</figcaption></figure><p class="tags"><span class="pill n">${esc(n.st||'Native to Rhode Island')}</span><span class="av">${avail(n)}</span></p><h3 id="dlgt">${esc(n.n)}</h3><p class="sci">${esc(n.s)}</p>
+  <dl class="dl"><div><dt>Type</dt><dd>${esc(TYPE1[n.t])}</dd></div><div><dt>Size</dt><dd>${esc(n.h)}</dd></div><div><dt>Light</dt><dd>${esc(light(n.l))}</dd></div><div><dt>Soil</dt><dd>${esc(soil(n.w))}</dd></div><div><dt>Blooms</dt><dd>${esc(n.bl)}</dd></div>${n.salt?'<div><dt>Coast</dt><dd>Handles salt spray</dd></div>':''}</dl>
+  <h4>Why it's good</h4><ul>${n.g.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${n.tip?`<p><b>Tip:</b> ${esc(n.tip)}</p>`:''}
+  <h4>Plant it instead of</h4><p>${(REP[id]||[]).map(i=>`<a href="#${i}">${esc(I[i].n)}</a>`).join(', ')}</p>
+  <h4>Finding it</h4><p>${n.a?'Garden centers often carry it; ask for it by the scientific name above.':'Less common in garden centers. Try native nurseries, plant sales and seed sources.'} <a href="#buy">See where to buy</a></p>
+  <p class="go"><a href="${gb(n.gb||n.s)}" target="_blank" rel="noopener">More photos on Go Botany</a></p>
+  <div class="btns"><button class="btn add" data-add="${id}" aria-pressed="${on}">${on?'On my list':'Add to my list'}</button></div>`;
+  openD()};
+const showList=()=>{const it=S.list.map(id=>N[id]);
+  $('#dlgc').innerHTML=`<h3 id="dlgt">My native plant list</h3>`+(it.length?`<ul class="ml2">${it.map(n=>`<li><span class="li2">${thumb(n.id)}<span><b>${esc(n.n)}</b> <span class="sci">${esc(n.s)}</span><br><span class="av">${avail(n)}</span></span></span><button class="btn" data-rm="${n.id}">Remove</button></li>`).join('')}</ul>
+  <p>Take the scientific names to the nursery and ask for straight species or local (ecoregion 59) plants.</p>
+  <div class="btns"><button class="btn add" id="copy">Copy list</button><button class="btn" id="clear">Clear list</button></div>
+  <label for="ltxt" class="vh">List as text</label><textarea id="ltxt" readonly rows="6">${esc(listText())}</textarea>`:`<p>Your list is empty. Use "Add to my list" on any native plant and it will show up here.</p>`);
+  openD()};
+const renderCount=()=>{$('#lc').textContent=S.list.length;$('#mylist').hidden=!S.list.length};
+const toggle=id=>{S.list=S.list.includes(id)?S.list.filter(x=>x!==id):[...S.list,id];saveList();renderCount();
+  document.querySelectorAll(`[data-add="${id}"]`).forEach(b=>{const on=S.list.includes(id);b.setAttribute('aria-pressed',on);b.textContent=on?'On my list':'Add to my list'})};
+
+/* ---------- wiring ---------- */
+let internal=false;
+const select=(id,scroll)=>{if(!I[id])return;S.sel=id;renderList();renderDetail();if(scroll)$('#swap').scrollIntoView()};
+const ALLP=[...INV,...NAT].sort((a,b)=>a.n.localeCompare(b.n));
+const renderCredits=()=>{$('#phcred').innerHTML=ALLP.map(x=>{const p=PH[x.id];return p?`<li><b>${esc(x.n)}</b> (<span class="sci">${esc(x.s)}</span>): <a href="${fileUrl(p[0])}" target="_blank" rel="noopener">${esc(p[1])}</a>, ${licTxt(p)}</li>`:''}).join('')};
+const renderAll=()=>{renderNeeds();renderList();renderDetail();renderNF();renderNat();renderPins();renderBuyF();renderSrc();renderCount();renderCredits()};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-id],[data-need],[data-prof],[data-add],[data-rm],[data-nf],[data-kind],[data-area],[data-pl],[data-close],#mylist,#nmore,#copy,#clear,a[href^="#"]');
+  if(!t)return;const d=t.dataset;
+  if(d.id!==undefined){S.sel=d.id;renderList();renderDetail();if(location.hash.slice(1)!==d.id){internal=true;location.hash=d.id}
+    if(innerWidth<900)$('#detail').scrollIntoView();return}
+  if(d.need!==undefined){S.need=S.need===d.need?'':d.need;renderNeeds();renderList();return}
+  if(d.prof!==undefined){prof(d.prof);return}
+  if(d.add!==undefined){toggle(d.add);return}
+  if(d.rm!==undefined){toggle(d.rm);showList();return}
+  if(d.nf!==undefined){S.nf=S.nf.includes(d.nf)?S.nf.filter(x=>x!==d.nf):[...S.nf,d.nf];renderNF();renderNat();return}
+  if(d.kind!==undefined){S.kind=d.kind;renderBuyF();renderSrc();return}
+  if(d.area!==undefined){S.area=d.area;S.place='';renderBuyF();renderPins();renderSrc();return}
+  if(d.pl!==undefined){S.place=S.place===d.pl?'':d.pl;if(S.place)S.area='';renderBuyF();renderPins();renderSrc();return}
+  if(d.close!==undefined){closeD();return}
+  if(t.id==='mylist'){e.preventDefault();showList();return}
+  if(t.id==='nmore'){S.nall=true;renderNat();return}
+  if(t.id==='copy'){const ta=$('#ltxt');const ok=()=>{t.textContent='Copied'};const no=()=>{ta.focus();ta.select();t.textContent='Select the text below to copy'};
+    try{navigator.clipboard.writeText(listText()).then(ok,no)}catch(err){no()}return}
+  if(t.id==='clear'){S.list=[];saveList();renderCount();renderList();renderDetail();renderNat();showList();return}
+  if(t.matches('a[href="#credits"]'))$('#credits').open=true;
+  if(t.matches('a[href^="#"]')&&dlg.open)closeD();
+});
+document.addEventListener('keydown',e=>{const p=e.target.closest&&e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();p.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeD()});
+$('#q').addEventListener('input',e=>{S.q=e.target.value;renderList()});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const r=visible();if(r.length)select(r[0].id,false)}});
+$('#town').innerHTML+=TOWNS.map(t=>`<option>${esc(t[0])}</option>`).join('');
+$('#town').addEventListener('change',e=>{S.town=e.target.value;renderSrc()});
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(I[h])select(h,!internal);internal=false});
+addEventListener('claude:export',e=>{const r=e.detail;
+  r.setRows('#inv',INV.map(v=>({'Invasive plant':v.n,'Scientific name':v.s,Type:TYPE1[v.t],'RI status':STAT[v.st],'Also sold as':v.aka,"Why it's a problem":v.why.join(' '),'How to spot it':v.spot,'Plant instead':v.sw.map(([id,w])=>`${N[id].n} (${N[id].s}): ${w}`).join('; '),'Photo credit':creditTxt(v.id)})));
+  r.setRows('#ngrid',NAT.map(n=>({'Native plant':n.n,'Scientific name':n.s,Status:n.st||'Native to Rhode Island',Type:TYPE1[n.t],Size:n.h,Light:light(n.l),Soil:soil(n.w),'Salt-tolerant':n.salt?'Yes':'No',Blooms:n.bl,"Why it's good":n.g.join(' '),Tip:n.tip||'',Replaces:(REP[n.id]||[]).map(i=>I[i].n).join(', '),Availability:avail(n),'On my list':S.list.includes(n.id)?'Yes':'','Photo credit':creditTxt(n.id)})));
+  r.setRows('#phcred',ALLP.map(x=>{const p=PH[x.id];return {Plant:x.n,'Scientific name':x.s,Photographer:p[1],License:p[2],'License link':p[3],'Original photo':fileUrl(p[0])}}));
+  r.setRows('#srcs',SRC.map(s=>({Source:s.n,Type:KINDS[s.kind],Where:s.town,'What they offer':s.what,When:s.when||'',Address:s.addr||'',Phone:s.phone||'',Website:s.url})))});
+
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({q:S.q,need:S.need,sel:S.sel,nf:S.nf,nall:S.nall,area:S.area,kind:S.kind,place:S.place,town:S.town}));
+const start=d=>{
+  if(d&&typeof d==='object'){for(const k of ['q','need','sel','area','kind','place','town'])if(typeof d[k]==='string')S[k]=d[k];if(Array.isArray(d.nf))S.nf=d.nf.filter(x=>typeof x==='string');S.nall=d.nall===true}
+  if(!I[S.sel])S.sel='barberry';if(S.place&&!P[S.place])S.place='';if(S.town&&!TOWNS.some(t=>t[0]===S.town))S.town='';
+  S.list=loadList();
+  const h=decodeURIComponent(location.hash.slice(1));if(I[h])S.sel=h;
+  $('#q').value=S.q;$('#town').value=S.town;
+  renderAll();
+  if(I[h])requestAnimationFrame(()=>$('#swap').scrollIntoView());
+};
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>
