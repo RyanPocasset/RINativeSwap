@@ -6,7 +6,7 @@ A free public tool produced by PPLT-AGIKS (Advanced Geospatial Initiative for Ki
 
 ## Site
 
-Live at https://ryanpocasset.github.io/RINativeSwap/, open to everyone (no login). GitHub Pages serves `index.html` and `img/` straight from the `main` branch of `RyanPocasset/RINativeSwap`, which holds the full source.
+Live at https://agiks.org/RINativeSwap/, open to everyone (no login), and listed on the [AGIKS free tools page](https://agiks.org/tools). GitHub Pages serves `index.html` and `img/` straight from the `main` branch of `agiks-hq/RINativeSwap`, which holds the full source; agiks.org is the agiks-hq organization's Pages domain.
 
 ## What's in it
 
