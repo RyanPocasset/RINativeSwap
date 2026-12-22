@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Native plant swaps for Rhode Island · PPLT-AGIKS</title>
-<meta name="description" content="Pair invasive landscape plants in Rhode Island with native plants that do the same job, and find where to buy them locally. A free tool from PPLT-AGIKS, Pocasset Pokanoket Land Trust.">
-<meta name="claude:search" content="An interactive Rhode Island guide that pairs invasive landscape plants with native plants that do the same job. People search or filter invasive trees, shrubs, vines, groundcovers, grasses and pond plants, read why each is a problem and how to spot it, browse native alternatives by sun, soil and coastal conditions, build a shopping list, and find nurseries, plant sales and seed sources on a map. Every plant has a photo, credited to its Wikimedia Commons photographer. Branded PPLT-AGIKS (Pocasset Pokanoket Land Trust) with the AGIKS emblem, ink-green and copper on warm paper; also called an invasive plant alternatives dashboard or a plant-this-not-that guide.">
+<title>Native plant swaps for Rhode Island · AGIKS</title>
+<meta name="description" content="Pair invasive landscape plants in Rhode Island with native plants that do the same job, and find where to buy them locally. A free AGIKS tool, made in partnership with the Pocasset Pokanoket Land Trust.">
+<meta name="claude:search" content="An interactive Rhode Island guide that pairs invasive landscape plants with native plants that do the same job. People search or filter invasive trees, shrubs, vines, groundcovers, grasses and pond plants, read why each is a problem and how to spot it, browse native alternatives by sun, soil and coastal conditions, build a shopping list, and find nurseries, plant sales and seed sources on a map. Every plant has a photo, credited to its Wikimedia Commons photographer. Branded AGIKS, in partnership with the Pocasset Pokanoket Land Trust, with the AGIKS emblem and the brook trout free tools emblem, ink-green and copper on warm paper; also called an invasive plant alternatives dashboard or a plant-this-not-that guide.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 560'%3E%3Cpath d='M24 30h352L200 280z' fill='%2316283A'/%3E%3Cpath d='M24 530h352L200 280z' fill='%232A5443'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,9 +36,12 @@ html{scroll-padding-top:72px}code{overflow-wrap:anywhere}
 .lockup{display:flex;align-items:center;gap:12px;margin-bottom:clamp(18px,3vw,28px)}
 .lockup .emb{flex:none;width:40px;height:auto;padding:3px;border-radius:8px;background:light-dark(transparent,#f1ece2)}
 .eyebrow{font:600 12.5px/1.2 var(--display);letter-spacing:.24em;text-transform:uppercase;color:var(--copper)}
-.org{display:block;font-weight:600;font-size:15px;line-height:1.3;margin-top:4px;color:var(--ink);text-decoration:none}
-a.org:hover{text-decoration:underline}
-.prog{font-size:13px;line-height:1.35;color:var(--mute)}
+.brandname{display:inline-block;font:700 27px/1 var(--display);letter-spacing:.07em;color:var(--ink);text-decoration:none}
+a.brandname:hover{text-decoration:underline;text-underline-offset:4px}
+.prog{font-size:13px;line-height:1.35;color:var(--mute);margin-top:4px}
+.partner{font-size:13px;line-height:1.35;color:var(--mute);margin-top:2px}
+.partner a{color:var(--ink);font-weight:600;text-decoration:none}
+.partner a:hover{text-decoration:underline}
 .rule{width:72px;height:4px;background:var(--copper);margin-top:16px}
 .hd{display:grid;gap:14px 40px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.hd{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end}}
@@ -60,7 +63,7 @@ a.org:hover{text-decoration:underline}
 </style>
 <header class="top">
   <div class="wrap">
-  <div class="lockup">__EMBLEM__<div><div class="eyebrow">PPLT · AGIKS</div><a class="org" href="https://pocassetlandtrust.org" target="_blank" rel="noopener">Pocasset Pokanoket Land Trust</a><div class="prog">Advanced Geospatial Initiative for Kincentric Stewardship</div></div></div>
+  <div class="lockup">__EMBLEM__<div><a class="brandname" href="https://agiks.org/" target="_blank" rel="noopener">AGIKS</a><div class="prog">Advanced Geospatial Initiative for Kincentric Stewardship</div><div class="partner">In partnership with the <a href="https://pocassetlandtrust.org" target="_blank" rel="noopener">Pocasset Pokanoket Land Trust</a></div></div></div>
   <div class="hd">
     <div>
       <h1>Swap invasive plants for Rhode Island natives</h1>
@@ -357,7 +360,7 @@ __MAPSVG__
 .credl li{break-inside:avoid;margin-bottom:6px}
 footer{background:var(--band);color:#d9d2c3;padding:28px 0;font-size:15px}
 footer .fl{display:flex;gap:14px;align-items:flex-start}
-footer .emb{flex:none;width:30px;height:auto;padding:3px;border-radius:6px;background:#f1ece2}
+footer .ft-emb{flex:none;width:64px;height:64px;border-radius:50%}
 footer .eyebrow{color:var(--copper-l);margin-bottom:6px}
 footer p+p{margin-top:6px}
 footer a{color:#f1ece2}
@@ -389,10 +392,11 @@ footer p+p{margin-top:6px}
 </section>
 <footer>
   <div class="wrap fl">
-    __MARK__
+    <img class="ft-emb" src="img/agiks-trout.webp" width="64" height="64" alt="AGIKS free tools emblem">
     <div>
-      <p class="eyebrow">PPLT · AGIKS</p>
-      <p>Produced by PPLT-AGIKS, <a href="https://pocassetlandtrust.org" target="_blank" rel="noopener">Pocasset Pokanoket Land Trust</a>. Plant lists, laws and sellers checked December 2026.</p>
+      <p class="eyebrow">AGIKS</p>
+      <p>Produced by AGIKS in partnership with the <a href="https://pocassetlandtrust.org" target="_blank" rel="noopener">Pocasset Pokanoket Land Trust</a>. Plant lists, laws and sellers checked December 2026.</p>
+      <p><a href="mailto:ryan@agiks.org">ryan@agiks.org</a> · <a href="https://agiks.org/tools" target="_blank" rel="noopener">More free AGIKS tools</a></p>
       <p>© 2026 Pocasset Pokanoket Land Trust. All rights reserved. Plant photos keep their own licenses; see the <a href="#credits">photo credits</a>.</p>
     </div>
   </div>

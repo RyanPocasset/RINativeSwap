@@ -8,7 +8,7 @@ unless ids are given. Then run src/make_photos.py to crop them into img/.
 """
 import hashlib, os, sys, time, urllib.parse, urllib.request
 
-UA = 'PPLT-AGIKS-NativeSwap/1.0 (https://github.com/RyanPocasset; ryan@pocassetlandtrust.org)'
+UA = 'AGIKS-NativeSwap/1.0 (https://agiks.org/RINativeSwap/; ryan@agiks.org)'
 
 
 def thumb_url(name, width):

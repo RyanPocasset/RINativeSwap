@@ -35,10 +35,9 @@ for sid in ids:
         assert p.exists(), p
 D["ph"] = ph
 data = json.dumps(D, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-# PPLT-AGIKS emblem (header) and the plain two-triangle mark (footer)
+# AGIKS emblem for the header lockup (the footer uses img/agiks-trout.webp, the AGIKS free tools emblem)
 EMBLEM = open(HERE / "agiks-emblem.svg", encoding="utf-8").read().strip()
-MARK = ('<svg class="emb" viewBox="0 0 400 560" width="30" height="42" aria-hidden="true" focusable="false">'
-        '<path d="M24 30h352L200 280z" fill="#16283A"/><path d="M24 530h352L200 280z" fill="#2A5443"/></svg>')
+assert (HERE.parent / "img" / "agiks-trout.webp").exists()
 
 def xy(lat, lon):
     return ((lon - m["lonMin"]) * m["cos0"] * m["k"], (m["latMax"] - lat) * m["k"])
@@ -63,7 +62,7 @@ for t, lat, lon, anc, rot in labels:
 svg = "\n".join("          " + p for p in parts)
 
 mp = json.dumps({"lonMin": m["lonMin"], "latMax": m["latMax"], "cos0": round(m["cos0"], 6), "k": round(m["k"], 4)})
-out = (tpl.replace("__EMBLEM__", EMBLEM).replace("__MARK__", MARK)
+out = (tpl.replace("__EMBLEM__", EMBLEM)
           .replace("__DATA__", data).replace("__MAP__", mp).replace("__MAPSVG__", svg)
           .replace("__W__", str(m["w"])).replace("__H__", str(int(m["h"]))))
 assert "__" not in out.replace("__proto__", ""), [l for l in out.splitlines() if "__" in l][:3]

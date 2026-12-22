@@ -1,8 +1,8 @@
-# Native plant swaps for Rhode Island · PPLT-AGIKS
+# Native plant swaps for Rhode Island · AGIKS
 
 A public-facing guide that pairs 38 invasive landscape plants found in Rhode Island with 58 native plants that do the same job, explains why each invasive is a problem and how to spot it, and lists 14 places to buy natives in and near Rhode Island, on a map that sorts by distance from any RI town.
 
-A free public tool produced by PPLT-AGIKS (Advanced Geospatial Initiative for Kincentric Stewardship), Pocasset Pokanoket Land Trust, December 2026.
+A free public tool produced by AGIKS (Advanced Geospatial Initiative for Kincentric Stewardship) in partnership with the Pocasset Pokanoket Land Trust, December 2026. Contact: [ryan@agiks.org](mailto:ryan@agiks.org).
 
 ## Site
 
@@ -10,8 +10,9 @@ Live at https://agiks.org/RINativeSwap/, open to everyone (no login), and listed
 
 ## What's in it
 
-- **Swap finder.** Search or filter the invasives by use (shade trees, hedges, fall color, groundcovers, wet spots, coastal and more). Each one shows its RI status, why it's a problem, how to spot it, and two to four native swaps with the reason each one fits.
-- **Native picks.** All 58 natives, filterable by light, soil, type, salt tolerance and how easy they are to find. Each plant opens a profile and can go on a shopping list that copies as text.
+- **Swap finder.** Three steps: find your plant (search, or pick what it's used for: shade trees, hedges, fall color, groundcovers, wet spots, coastal and more), plant one of the two to four native swaps instead, and build your plant list. Each invasive shows its RI status and why it's a problem, with more reasons, how to spot it and other names it's sold under one tap away.
+- **Your plant list.** Built into the swap finder: each plant on it notes which invasive it replaces, and the list copies as text for the nursery. It stays in the visitor's browser between visits.
+- **Native picks.** All 58 natives, filtered by light, soil and type dropdowns plus salt tolerance and how easy they are to find. Each plant opens a profile and can go on the plant list.
 - **Where to buy.** Nurseries, garden centers, plant sales and seed sources, on a map with town-level pins.
 - **Photos.** Every plant has a photo from Wikimedia Commons: in the invasive list, the swap finder, the native plant cards, the plant profiles and the shopping list. Each large photo carries its credit, and the Sources section has the full photo credits list.
 - **Why it matters.** How invasives escape, why natives matter to birds, the 2026 Invasive Plant Management Act, what to do about invasives already in a yard, and the RI Forestry Support Program workshop sign-up.
@@ -25,8 +26,9 @@ Links into the page: `#swap`, `#natives`, `#buy`, `#learn`, `#law`, `#sources`, 
 | File | What it holds |
 |---|---|
 | `src/data.py` | All content: invasives (status, why, how to spot, swaps), natives (size, light, soil, salt, bloom, why it's good, tips), sellers, map pins and town centers. Runs checks (every swap points to a native, every native is used) and writes `src/data.json`. |
-| `src/template.html` | Page layout, styles and script, with placeholders for the data, map and emblem. PPLT-AGIKS palette (ink, land green, copper on paper and stone) and type (Barlow, Barlow Semi Condensed), matching the other AGIKS tools. |
-| `src/agiks-emblem.svg` | The AGIKS emblem used in the header lockup; the footer and favicon use the plain two-triangle mark. |
+| `src/template.html` | Page layout, styles and script, with placeholders for the data, map and emblem. AGIKS palette (ink, land green, copper on paper and stone) and type (Barlow, Barlow Semi Condensed), matching the other AGIKS tools. |
+| `src/agiks-emblem.svg` | The AGIKS emblem in the header lockup (AGIKS, in partnership with the Pocasset Pokanoket Land Trust); the favicon is the plain two-triangle mark. |
+| `img/agiks-trout.webp` | The AGIKS free tools emblem (brook trout) in the footer, cut down from the agiks.org original. |
 | `src/build.py` | Fills the template and writes `index.html`. It also reads `src/photos.tsv` and checks that every plant has both photo files. |
 | `src/photos.tsv` | One photo per plant: the Wikimedia Commons file, its license and the photographer as credited on Commons. The page builds its captions and credits list from this file. |
 | `img/<id>.jpg`, `img/t/<id>.jpg` | The photos, cropped to 3:2 (up to 800 px wide) and to 160 px squares for the lists. |
@@ -57,4 +59,4 @@ Photos were chosen to show each plant's most recognizable feature (berries, flow
 - "Easy to find" is a general guide to garden-center stock, not an inventory. Seller details come from each seller's materials, the Massachusetts native plant seller list, Native Plant Trust's nursery list and ecoRI News; they were checked in December 2026 and should be rechecked each spring.
 - The full source list is in the page's Sources section.
 
-All rights reserved, except the plant photos, which keep their own licenses; see `LICENSE`.
+© 2026 Pocasset Pokanoket Land Trust. All rights reserved, except the plant photos, which keep their own licenses; see `LICENSE`.
